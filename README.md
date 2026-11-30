@@ -27,6 +27,13 @@ Before adopting the canonical renderer for a later dependency upgrade, complete
 UI/feature parity against the project's currently approved presentation. A library
 pin bump never silently changes scientific results or an approved saved view.
 
+The reviewed `presentation.clustering_order: hdbscan-first` option opens HDBSCAN
+and keeps UMAP KNN as the alternative and unavailable-result fallback. Explicit
+saved-view links retain their selection. The shared library updates only the
+clustering menu/routing functions and app cache key; all scientific files and
+project-specific point-model inspection remain unchanged. Site parity checks
+derive both presentation files from the verified frozen originals.
+
 The copied scientific controllers retain their numeric settings and frozen source
 anchors. They are source-migration candidates, not approval to execute or resume
 historical batches. New project-scoped source/runtime inventories and native
@@ -54,6 +61,28 @@ locations are unchanged. Imported adapters retain the source MIT notice in LICEN
 For a new source-only checkout, use Git partial clone (`git clone --filter=blob:none`)
 to avoid downloading historical publication blobs. Git history is preserved.
 The separate research-workflows policy pin retains the producer contract.
+
+## Proposed workflow library update
+
+The exact dependency pin includes the shared immutable-intake, run-local metrics,
+verified recovery and report-pagination changes. Merge this pin update only after
+the library PR is reviewed and its commit remains reachable. The previous pin is
+retained in Git for rollback. This source update selects no scientific run and
+does not regenerate the saved site or change its manifest, URLs or bytes.
+
+New generic analyses use `structure-clustering inspect-inputs` and
+`structure-clustering analyze --plan` before a separately approved run. They expand
+all conformers, preserve native chain IDs, require explicit chain correspondence
+when needed, and leave expanded conformers unscored without an explicit score map.
+Metrics are fresh and run-local unless an explicit database is supplied; that
+database's stored label rules are retained unless overridden. New run recovery
+requires identical inputs, settings, library revision and runtime. Molecular
+reports are opt-in and include every cluster across additional pages.
+
+The project-owned ProteinEBM controllers retain their scientific settings and
+frozen paths. Their historical manifests do not acquire the generic recovery
+contract through a dependency upgrade. Source/import and frozen-manifest checks
+are compatibility evidence, not native scientific validation of a new run.
 
 ## Source and data
 
